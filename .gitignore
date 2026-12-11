@@ -1,0 +1,14 @@
+# The game and everything taken from it: never commit them. The playable game is published as a release asset.
+BRISCOLA.EXE
+*.EXE
+game/
+decomp/
+ghidra_project/
+
+# build output, test runs, temporary files
+wrapper/build/
+dist/
+logs/
+scratch/
+*.zip
+__pycache__/
